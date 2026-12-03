@@ -27,8 +27,11 @@ BEGIN:VEVENT
 SUMMARY:Swing Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20270215T160000
 DTEND;TZID=America/Los_Angeles:20270216T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:1ae9ba09137ee6fd@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/78025e292bbc.ics
 END:VEVENT
 END:VCALENDAR

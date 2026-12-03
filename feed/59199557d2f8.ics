@@ -27,810 +27,1101 @@ BEGIN:VEVENT
 SUMMARY:OUT: holiday
 DTSTART;TZID=America/Los_Angeles:20260907T074500
 DTEND;TZID=America/Los_Angeles:20260907T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:cbc60accf6abf19c@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20260908T074500
 DTEND;TZID=America/Los_Angeles:20260908T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:efb5fce57fe98fc6@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20260909T080000
 DTEND;TZID=America/Los_Angeles:20260909T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:f417a9a0658ec875@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20260910T080000
 DTEND;TZID=America/Los_Angeles:20260910T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:96cbc523d07b9a18@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20260911T080000
 DTEND;TZID=America/Los_Angeles:20260911T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:88569bc583789b2d@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20260917T154500
 DTEND;TZID=America/Los_Angeles:20260918T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:f9d058ba9d526fb5@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20260918T154500
 DTEND;TZID=America/Los_Angeles:20260919T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:a415a1d260ef307f@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20260919T114500
 DTEND;TZID=America/Los_Angeles:20260920T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:a83fb95bb105fd7d@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20260920T114500
 DTEND;TZID=America/Los_Angeles:20260921T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:6285a46f5a704b6e@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20260916T160000
 DTEND;TZID=America/Los_Angeles:20260917T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:f393fcf282ac39a5@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20260921T154500
 DTEND;TZID=America/Los_Angeles:20260922T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:2f370cac42c0bbf7@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20260922T154500
 DTEND;TZID=America/Los_Angeles:20260923T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:51fd6f06690a122f@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20260923T154500
 DTEND;TZID=America/Los_Angeles:20260924T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:97ab8831976c2767@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20260924T160000
 DTEND;TZID=America/Los_Angeles:20260925T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:48e4d9c047a1bdb8@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20260925T160000
 DTEND;TZID=America/Los_Angeles:20260926T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:b7437762bdb462e2@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20260929T234500
 DTEND;TZID=America/Los_Angeles:20260930T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:ea383391f3474ce5@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20260930T234500
 DTEND;TZID=America/Los_Angeles:20261001T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:6101e887020b73fb@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261001T234500
 DTEND;TZID=America/Los_Angeles:20261002T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:114c03ce9900545f@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L Khashayar 00:00 - 02:00 Saad 02:00 - 05:00 Cassidy 05:00 -
   09:00 Rouland 09:00 - 12:00
 DTSTART;TZID=America/Los_Angeles:20261002T234500
 DTEND;TZID=America/Los_Angeles:20261003T120000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:008c4cdc29fdb9a7@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20261003T234500
 DTEND;TZID=America/Los_Angeles:20261004T120000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:9b6a654371ebc2be@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261004T234500
 DTEND;TZID=America/Los_Angeles:20261005T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:5766d50b8353dd01@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261005T234500
 DTEND;TZID=America/Los_Angeles:20261006T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:315b909b47b05aa6@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261007T000000
 DTEND;TZID=America/Los_Angeles:20261007T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:828e32f3abd71eac@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261008T000000
 DTEND;TZID=America/Los_Angeles:20261008T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:e8ecbd6b2c0e059d@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261009T000000
 DTEND;TZID=America/Los_Angeles:20261009T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:c0c6b8968fd6ca86@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20261014T074500
 DTEND;TZID=America/Los_Angeles:20261014T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:13d4812e0b647432@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20261015T074500
 DTEND;TZID=America/Los_Angeles:20261015T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:ed903098ffe46e7f@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20261016T074500
 DTEND;TZID=America/Los_Angeles:20261016T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:2514cb861fe0927b@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261012T080000
 DTEND;TZID=America/Los_Angeles:20261012T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:b725fa82b36114f4@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261013T080000
 DTEND;TZID=America/Los_Angeles:20261013T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:4c5cbed647debf5c@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20261019T074500
 DTEND;TZID=America/Los_Angeles:20261019T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:1fe974e46ca1bbf8@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L Khashayar/Duran covering
 DTSTART;TZID=America/Los_Angeles:20261020T074500
 DTEND;TZID=America/Los_Angeles:20261020T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:ddbd3971ea58cb18@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20261021T080000
 DTEND;TZID=America/Los_Angeles:20261021T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:cbf03186281b06f9@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261022T080000
 DTEND;TZID=America/Los_Angeles:20261022T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:93d181be8dbbd127@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20261023T080000
 DTEND;TZID=America/Los_Angeles:20261023T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:eeaf3335751e0051@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261029T154500
 DTEND;TZID=America/Los_Angeles:20261030T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:edad7d7b9448fd8d@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261030T154500
 DTEND;TZID=America/Los_Angeles:20261031T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:c80eb3ad70c8bfcb@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261031T114500
 DTEND;TZID=America/Los_Angeles:20261101T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:2098d7c6665bec96@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261101T114500
 DTEND;TZID=America/Los_Angeles:20261102T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:7d7937777c7977e2@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261028T160000
 DTEND;TZID=America/Los_Angeles:20261029T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:dff0704dd21c315a@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20261102T154500
 DTEND;TZID=America/Los_Angeles:20261103T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:864183b342f236fc@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L Lopardo 4-10pmish
 DTSTART;TZID=America/Los_Angeles:20261103T154500
 DTEND;TZID=America/Los_Angeles:20261104T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:d7975bc8444188a4@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261104T154500
 DTEND;TZID=America/Los_Angeles:20261105T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:df536429ddb8bc30@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261105T160000
 DTEND;TZID=America/Los_Angeles:20261106T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:688ee1a1cc3e8b29@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20261106T160000
 DTEND;TZID=America/Los_Angeles:20261107T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:7d9b7c67aa0b7d49@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261110T234500
 DTEND;TZID=America/Los_Angeles:20261111T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:4730e349391b37b8@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261111T234500
 DTEND;TZID=America/Los_Angeles:20261112T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:ce5c0e0a55e7b017@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261112T234500
 DTEND;TZID=America/Los_Angeles:20261113T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:da927e5b363372f8@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261113T234500
 DTEND;TZID=America/Los_Angeles:20261114T120000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:c310b06284f67e88@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261114T234500
 DTEND;TZID=America/Los_Angeles:20261115T120000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:2082a70fc3a39760@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261115T234500
 DTEND;TZID=America/Los_Angeles:20261116T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:c01da493c1e295f6@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20261116T234500
 DTEND;TZID=America/Los_Angeles:20261117T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:a3da3ada5f636a97@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20261118T000000
 DTEND;TZID=America/Los_Angeles:20261118T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:92bb9b7a2059c478@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261119T000000
 DTEND;TZID=America/Los_Angeles:20261119T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:a12e722075dedef0@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20261120T000000
 DTEND;TZID=America/Los_Angeles:20261120T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:108fd859d4896313@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20261125T074500
 DTEND;TZID=America/Los_Angeles:20261125T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:4eeefa6f9c01aff2@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20261126T074500
 DTEND;TZID=America/Los_Angeles:20261126T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:8f7bbbff8a585fb4@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20261127T074500
 DTEND;TZID=America/Los_Angeles:20261127T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:f677e63b4a11c86f@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261123T080000
 DTEND;TZID=America/Los_Angeles:20261123T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:7bc79d68a844acc9@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: S/L
 DTSTART;TZID=America/Los_Angeles:20261124T080000
 DTEND;TZID=America/Los_Angeles:20261124T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:8f63c8153515a591@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261129T114500
 DTEND;TZID=America/Los_Angeles:20261130T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:784173f6b4da86ff@acr-schedule
-DESCRIPTION:Role: Operator\nNote: 10:00 - 22:00
+DESCRIPTION:Role: Operator\nNote: 10:00 - 22:00\nThis ACR shift calendar ha
+ s MOVED to SLAC hosting and is no longer updated. To keep seeing your shif
+ ts and future changes\, re-subscribe (no login needed) to: https://slaclab
+ .github.io/acr-schedule-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261130T154500
 DTEND;TZID=America/Los_Angeles:20261201T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:ad0d5b114288400d@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261201T154500
 DTEND;TZID=America/Los_Angeles:20261202T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:80c7deb790f9c4ca@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift
 DTSTART;TZID=America/Los_Angeles:20261202T154500
 DTEND;TZID=America/Los_Angeles:20261203T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:b7a16c656b984de9@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261203T160000
 DTEND;TZID=America/Los_Angeles:20261204T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:598a8836211133ed@acr-schedule
-DESCRIPTION:Role: Backup
+DESCRIPTION:Role: Backup\nThis ACR shift calendar has MOVED to SLAC hosting
+  and is no longer updated. To keep seeing your shifts and future changes\,
+  re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedule
+ -feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swing Shift - Backup
 DTSTART;TZID=America/Los_Angeles:20261204T160000
 DTEND;TZID=America/Los_Angeles:20261205T000000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:136052c605b15994@acr-schedule
-DESCRIPTION:Role: Backup\nNote: in 2-6pm
+DESCRIPTION:Role: Backup\nNote: in 2-6pm\nThis ACR shift calendar has MOVED
+  to SLAC hosting and is no longer updated. To keep seeing your shifts and 
+ future changes\, re-subscribe (no login needed) to: https://slaclab.github
+ .io/acr-schedule-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261208T234500
 DTEND;TZID=America/Los_Angeles:20261209T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:7510b86996d47c5b@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261209T234500
 DTEND;TZID=America/Los_Angeles:20261210T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:693c44d197976363@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261210T234500
 DTEND;TZID=America/Los_Angeles:20261211T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:2253766adb6c72bd@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261211T234500
 DTEND;TZID=America/Los_Angeles:20261212T120000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:d1df9935cb58c026@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261212T234500
 DTEND;TZID=America/Los_Angeles:20261213T120000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:f0c58f49b1609f9a@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261213T234500
 DTEND;TZID=America/Los_Angeles:20261214T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:e9df6d9823f239ee@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261214T234500
 DTEND;TZID=America/Los_Angeles:20261215T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:78c50956183b4a6b@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261215T234500
 DTEND;TZID=America/Los_Angeles:20261216T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:ec3250941f5276fc@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261216T234500
 DTEND;TZID=America/Los_Angeles:20261217T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:80aed632f4ffed60@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Owl Shift
 DTSTART;TZID=America/Los_Angeles:20261217T234500
 DTEND;TZID=America/Los_Angeles:20261218T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:54cebe0ab315f917@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261221T074500
 DTEND;TZID=America/Los_Angeles:20261221T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:ca3038bcb79428d0@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261222T074500
 DTEND;TZID=America/Los_Angeles:20261222T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:a78cbf53f8a11701@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261223T074500
 DTEND;TZID=America/Los_Angeles:20261223T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:33258b9734f0d4f3@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261224T074500
 DTEND;TZID=America/Los_Angeles:20261224T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:31c4761244844787@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261225T074500
 DTEND;TZID=America/Los_Angeles:20261225T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:b5a0a6432e70e764@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261228T074500
 DTEND;TZID=America/Los_Angeles:20261228T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:39665fb336887518@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261229T074500
 DTEND;TZID=America/Los_Angeles:20261229T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:74029edd358381bd@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261230T074500
 DTEND;TZID=America/Los_Angeles:20261230T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:12443f56b2160087@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20261231T074500
 DTEND;TZID=America/Los_Angeles:20261231T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:509a0e338953ae6e@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: Day Shift
 DTSTART;TZID=America/Los_Angeles:20270101T074500
 DTEND;TZID=America/Los_Angeles:20270101T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:27e90d231d0f91b7@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20270104T074500
 DTEND;TZID=America/Los_Angeles:20270104T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:49b5b231675918c3@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20270105T074500
 DTEND;TZID=America/Los_Angeles:20270105T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:d95341a24c796074@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20270106T074500
 DTEND;TZID=America/Los_Angeles:20270106T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:93a73d5a4d05a905@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20270107T074500
 DTEND;TZID=America/Los_Angeles:20270107T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:9602fadc7162d1ee@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OUT: vacation
 DTSTART;TZID=America/Los_Angeles:20270108T074500
 DTEND;TZID=America/Los_Angeles:20270108T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:9a13ab7afda8b42e@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20270111T074500
 DTEND;TZID=America/Los_Angeles:20270111T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:f7550185d5c3007a@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20270112T074500
 DTEND;TZID=America/Los_Angeles:20270112T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:7118ffb2ea40d717@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20270113T074500
 DTEND;TZID=America/Los_Angeles:20270113T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:0e495f9e0cdcf44b@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20270114T074500
 DTEND;TZID=America/Los_Angeles:20270114T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:575d2b8728294bfe@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day Shift
 DTSTART;TZID=America/Los_Angeles:20270115T074500
 DTEND;TZID=America/Los_Angeles:20270115T160000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:c31079fe3827e2b7@acr-schedule
-DESCRIPTION:Role: Operator
+DESCRIPTION:Role: Operator\nThis ACR shift calendar has MOVED to SLAC hosti
+ ng and is no longer updated. To keep seeing your shifts and future changes
+ \, re-subscribe (no login needed) to: https://slaclab.github.io/acr-schedu
+ le-feeds/feed/59199557d2f8.ics
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PAMM: S10 Inj Vault C/A
 DTSTART;TZID=America/Los_Angeles:20261209T060000
 DTEND;TZID=America/Los_Angeles:20261209T080000
-DTSTAMP:20261203T233005Z
+DTSTAMP:20261203T233328Z
 UID:12a1a1c00f6d7d2a@acr-schedule-pamm
-DESCRIPTION:PAMM activity (owl W-F)
+DESCRIPTION:PAMM activity (owl W-F)\nThis ACR shift calendar has MOVED to S
+ LAC hosting and is no longer updated. To keep seeing your shifts and futur
+ e changes\, re-subscribe (no login needed) to: https://slaclab.github.io/a
+ cr-schedule-feeds/feed/59199557d2f8.ics
 END:VEVENT
 END:VCALENDAR
